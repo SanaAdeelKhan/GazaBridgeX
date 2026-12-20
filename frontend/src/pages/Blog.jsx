@@ -4,11 +4,17 @@ import { Link } from 'react-router-dom';
 import { blogPosts } from '../data/blog';
 import colors from '../theme/colors';
 import { useAppTranslation } from '../hooks/useAppTranslation';
+import SEO from '../components/SEO';
 
 export default function Blog() {
   const { t } = useAppTranslation();
   return (
     <div className="pt-24">
+      <SEO
+        title="Blog: Stories & Insights"
+        description="Read about GazaBridge's mission, impact, and the people we serve: stories and insights from our volunteer-driven education community."
+        canonicalPath="/blog"
+      />
       <section className="relative py-20 overflow-hidden">
         <div className="absolute inset-0" style={{ backgroundColor: colors.primaryLight }} />
         <div className="relative max-w-7xl mx-auto px-6">

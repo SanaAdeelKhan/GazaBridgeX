@@ -16,6 +16,8 @@ GazaBridge connects individuals in Gaza with international volunteers offering f
 - Mission: https://gazabridge.netlify.app/mission
 - FAQ: https://gazabridge.netlify.app/faq
 - Feedback: https://gazabridge.netlify.app/feedback
+- Blog: https://gazabridge.netlify.app/blog
+- The Genesis of GazaBridge (founder story): https://gazabridge.netlify.app/blog/genesis-of-gazabridge-connecting-classrooms
 
 ## Core Offerings
 - Mentorship & 1-on-1 Sessions: Direct guidance from global industry professionals.

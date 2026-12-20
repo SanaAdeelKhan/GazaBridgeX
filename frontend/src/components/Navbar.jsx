@@ -15,7 +15,7 @@ const navLinks = [
   { key: 'howItWorks', href: '/how-it-works' },
   { key: 'services', href: '/services' },
   { key: 'about', href: '/about' },
-  // { name: 'Blog',         href: '/blog' },
+  { key: 'blog', href: '/blog' },
   { key: 'faq', href: '/faq' },
   { key: 'feedback', href: '/feedback' },
 ];
