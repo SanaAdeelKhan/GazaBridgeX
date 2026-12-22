@@ -199,3 +199,6 @@ frontend/.env
 # .gitignore mein add karo
 .env
 .env.*
+# Local Redis dump (runtime data, never commit)
+dump.rdb
+*.rdb
